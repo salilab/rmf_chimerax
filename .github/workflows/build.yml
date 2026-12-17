@@ -15,7 +15,13 @@ jobs:
         - os: macos-latest
           python-version: 3.14  # Need to match that used by ChimeraX
           with_qt: true
+        - os: windows-latest
+          python-version: 3.14  # Need to match that used by ChimeraX
+          with_qt:
     runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash  # Windows runners default to PowerShell
 
     steps:
     - uses: actions/checkout@v7
