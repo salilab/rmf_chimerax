@@ -1,6 +1,6 @@
 0.17 - 2026-12-18
 =================
- - Update to work with ChimeraX 1.13
+ - Update to work with ChimeraX 1.13.
 
 0.16 - 2024-07-19
 =================
