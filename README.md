@@ -55,12 +55,11 @@ Windows or Mac) or `CHIMERAX_EXE` to the full path to the `chimerax` binary
 
 We build releases by simply running `make wheel` on Linux and Mac.
 In each case we try to build on the oldest system ChimeraX itself supports
-to maximize binary compatibility (RHEL 8, Intel macOS 12.0, and
-ARM64 macOS 12.1, respectively).
+to maximize binary compatibility (RHEL 9 and ARM64 macOS 13, respectively).
 
 On Windows 10, from the `rmf_chimerax` working directory we run
 
-    "C:\Program Files\ChimeraX 1.3\bin\ChimeraX-console.exe" --nogui
+    "C:\Program Files\ChimeraX 1.13\bin\ChimeraX-console.exe" --nogui
 
 and then run `devel build . exit true` from the ChimeraX prompt.
 
